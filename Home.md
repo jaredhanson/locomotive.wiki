@@ -9,4 +9,5 @@ Welcome to the Locomotive wiki!
 #### Related Projects
 
 - [[Web Frameworks for Node]]
+- [[Web Frameworks for CoffeeScript]]
 - [[Web Frameworks for Ruby]]
