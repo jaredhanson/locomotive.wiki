@@ -2,10 +2,9 @@ Locomotive is packaged and delivered as a module for [Node](http://nodejs.org).
 
 ## Increment Version
 
-Prior to building a release package, the version number should be incremented.  This is done by modifying the version information in the following files:
+Prior to building a release package, the version number should be incremented.  This is done by modifying the version information in the following file:
 
   - `version` field in _package.json_
-  - `exports.version` property in _lib/locomotive/index.js_.
 
 ## Smoke Test
 
