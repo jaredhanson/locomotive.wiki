@@ -7,13 +7,18 @@
 - Web: [http://rubyonrails.org](http://rubyonrails.org/)
 - GitHub: [https://github.com/rails/rails](https://github.com/rails/rails)
 
-<table>
-  <thead>
-    <tr><th>Project</th><th>Description</th>
-  </thead>
-  <tbody>
-    <tr><td><a href="http://rack.rubyforge.org/">Rack</a></td><td>A modular Ruby webserver interface.</td>
-    <tr><td><a href="http://rubyonrails.org/">Ruby on Rails</a></td><td>Full-stack web application framework.</td>
-    <tr><td><a href="http://www.sinatrarb.com/">Sinatra</a></td><td>Classy web-development dressed in a DSL.</td>
-  </tbody>
-</table>
+
+## Sinatra
+> Classy web-development dressed in a DSL.
+
+#### Links
+- Web: [http://www.sinatrarb.com](http://www.sinatrarb.com/)
+- GitHub: [https://github.com/sinatra/sinatra](https://github.com/sinatra/sinatra)
+
+
+## Rack
+> Rack provides a minimal, modular and adaptable interface for developing web applications in Ruby. By wrapping HTTP requests and responses in the simplest way possible, it unifies and distills the API for web servers, web frameworks, and software in between (the so-called middleware) into a single method call.
+
+#### Links
+- Web: [http://rack.rubyforge.org](http://rack.rubyforge.org/)
+- GitHub: [https://github.com/rack/rack](https://github.com/rack/rack)
