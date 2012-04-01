@@ -8,6 +8,14 @@
 - GitHub: [https://github.com/rails/rails](https://github.com/rails/rails)
 
 
+## Padrino
+> Padrino is a ruby framework built upon the Sinatra web library. Sinatra is a DSL for creating simple web applications in Ruby. Padrino was created to make it fun and easy to code more advanced web applications while still adhering to the spirit that makes Sinatra great!
+
+#### Links
+- Web: [http://www.padrinorb.com](http://www.padrinorb.com/)
+- GitHub: [https://github.com/padrino/padrino-framework](https://github.com/padrino/padrino-framework)
+
+
 ## Sinatra
 > Classy web-development dressed in a DSL.
 
