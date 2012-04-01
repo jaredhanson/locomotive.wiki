@@ -13,4 +13,4 @@
 
 #### Links
 - Web: [http://derbyjs.com](http://derbyjs.com/)
-- GitHub: [https://github.com/codeparty/derby](https://github.com/codeparty/derby/)
+- GitHub: [https://github.com/codeparty/derby](https://github.com/codeparty/derby)
