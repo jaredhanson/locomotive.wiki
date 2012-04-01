@@ -8,6 +8,14 @@
 - GitHub: [https://github.com/Shopify/batman](https://github.com/Shopify/batman)
 
 
+## Tower.js
+> Full Stack Web Framework for Node.js and the Browser.  Built on top of Node's Connect and Express, modeled after Ruby on Rails. Built for the client and server from the ground up.
+
+#### Links
+- Web: [http://towerjs.org](http://towerjs.org/)
+- GitHub: [https://github.com/viatropos/tower](https://github.com/viatropos/tower)
+
+
 ## Derby
 > MVC framework making it easy to write realtime, collaborative applications that run in both Node.js and browsers.
 
