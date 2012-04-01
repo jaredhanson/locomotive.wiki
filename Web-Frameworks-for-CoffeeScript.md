@@ -1,10 +1,14 @@
-<table>
-  <thead>
-    <tr><th>Project</th><th>Description</th>
-  </thead>
-  <tbody>
-    <tr><td><a href="http://batmanjs.org/">Batman.js</a></td><td>A full-stack JavaScript framework that helps you build rich, single-page applications with power and speed.</td></tr>
-    <tr><td><a href="http://core-js.org/">CoreJS</a></td><td>MVC Web Application Framework for NodeJS written in CoffeeScript.</td></tr>
-    <tr><td><a href="http://derbyjs.com/">Derby</a></td><td>MVC framework making it easy to write realtime, collaborative applications that run in both Node.js and browsers.</td></tr>
-  </tbody>
-</table>
+## Batman.js
+> Batman.js is a framework for building rich web applications with CoffeeScript or JavaScript. App code is concise and declarative, thanks to a powerful system of view bindings and observable properties. The API is designed with developer and designer happiness as its first priority.
+
+#### Links
+- Web: [http://batmanjs.org](http://batmanjs.org/)
+- GitHub: [https://github.com/Shopify/batman](https://github.com/Shopify/batman)
+
+
+## Derby
+> MVC framework making it easy to write realtime, collaborative applications that run in both Node.js and browsers.
+
+#### Links
+- Web: [http://derbyjs.com](http://derbyjs.com/)
+- GitHub: [https://github.com/codeparty/derby](https://github.com/codeparty/derby/)
