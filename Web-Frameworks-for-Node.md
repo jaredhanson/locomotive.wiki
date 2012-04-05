@@ -1,3 +1,12 @@
+***
+
+## Geddy
+> A simple, structured Web framework for Node.
+
+#### Links
+- Web: [http://geddyjs.org](http://geddyjs.org/)
+- GitHub: [https://github.com/mde/geddy](https://github.com/mde/geddy)
+
 <table>
   <thead>
     <tr><th>Project</th><th>Description</th>
