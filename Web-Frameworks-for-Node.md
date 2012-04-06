@@ -12,7 +12,7 @@
 > High performance, high class web development for Node.js.
 
 #### Links
-- Web: [http://expressjs.com/](http://expressjs.com/)
+- Web: [http://expressjs.com](http://expressjs.com/)
 - GitHub: [https://github.com/visionmedia/express](https://github.com/visionmedia/express)
 
 <table>
