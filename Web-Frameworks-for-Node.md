@@ -1,5 +1,12 @@
 ***
 
+## Locomotive
+> Powerful MVC web framework for Node.js.
+
+#### Links
+- Web: [http://locomotivejs.org/](http://locomotivejs.org/)
+- GitHub: [https://github.com/jaredhanson/locomotive](https://github.com/jaredhanson/locomotive)
+
 ## Geddy
 > A simple, structured Web framework for Node.
 
