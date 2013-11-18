@@ -1,2 +1,2 @@
 ### Removed
-  - `Locomotive#controller` controllers are auto-required
+  - `Locomotive#controller` controllers are now auto-required
