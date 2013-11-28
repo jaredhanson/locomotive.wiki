@@ -1,2 +1,1 @@
-* [Bookmarkleteer](http://bookmarkleteer.com/) (source: https://github.com/coolaj86/bookmarkleteer)
-* [Locomotive-Drywall-Seed](https://github.com/adityamukho/locomotive-drywall-seed) -- [Drywall] (http://jedireza.github.io/drywall/) repackaged into a Locomotive app.
+[Bookmarkleteer](http://bookmarkleteer.com/) (source: https://github.com/coolaj86/bookmarkleteer)
