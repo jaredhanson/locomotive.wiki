@@ -1,1 +1,0 @@
-[Bookmarkleteer](http://bookmarkleteer.com/) (source: https://github.com/coolaj86/bookmarkleteer)
