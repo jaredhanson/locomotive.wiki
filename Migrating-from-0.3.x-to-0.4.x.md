@@ -4,3 +4,4 @@
 
 ### Changed
   - renamed `Locomotive#invoke` to `Locomotive#invokable`
+  - after filters now run after the response has finished
