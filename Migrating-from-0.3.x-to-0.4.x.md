@@ -8,7 +8,7 @@
   - a `server.js` file is now the recommended way to start a server, replacing `lcm server`
 
 
-#### server.js
+##### server.js
 
 ```javascript
 var locomotive = require('locomotive')
