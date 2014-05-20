@@ -1,5 +1,3 @@
-***
-
 ## Tower.js
 > Full Stack Web Framework for Node.js and the Browser.  Built on top of Node's Connect and Express, modeled after Ruby on Rails. Built for the client and server from the ground up.
 
